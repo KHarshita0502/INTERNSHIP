@@ -49,6 +49,7 @@ The following checks were performed:
 In progress.
 
 ## Project File
+[Download Excel Workbook](https://github.com/KHarshita0502/INTERNSHIP/blob/main/Customer_Churn_Task1_Data_Quality_EDA.xlsx)
 
 
 The Excel workbook contains the original dataset, data audit, and cleaned dataset.
