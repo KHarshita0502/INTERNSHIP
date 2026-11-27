@@ -49,7 +49,7 @@ The following checks were performed:
 In progress.
 
 ## Project File
-`Customer_Churn_Analysis.xlsx`
+'[Download Customer Churn Analysis Excel Workbook](https://github.com/KHarshita0502/INTERNSHIP/blob/main/customer_churn_sample.xlsx)`
 
 The Excel workbook contains the original dataset, data audit, and cleaned dataset.
 
