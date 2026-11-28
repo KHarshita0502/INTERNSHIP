@@ -49,7 +49,62 @@ The following checks were performed:
 In progress.
 
 ## Project File
-[Download Excel Workbook](https://github.com/KHarshita0502/INTERNSHIP/blob/main/Customer_Churn_Task1_Data_Quality_EDA.xlsx)
+[Download Excel Workbook](https://github.com/KHarshita0502/INTERNSHIP/blob/main/Customer_Churn_Task1_Data_Quality_EDA.xlsx) 
+
+
+
+# Customer Churn – Business KPI Dashboard (Excel)
+
+Task 2 of my Data Analytics virtual internship. This project focuses on building an Excel dashboard to analyse customer churn, retention, revenue at risk and customer segments.
+
+## Dataset
+
+15 customer records containing tenure, subscription type, monthly charges, contract type, payment method and churn status.
+
+## KPI Definitions
+
+| KPI             | Definition                                | Value (No Filters) |
+| --------------- | ----------------------------------------- | -----------------: |
+| Total Customers | Total number of customers                 |                 15 |
+| Churn Rate      | Churned customers ÷ total customers       |             46.67% |
+| Retention Rate  | Retained customers ÷ total customers      |             53.33% |
+| Revenue at Risk | Monthly charges of churned customers      |             409.93 |
+| Average Tenure  | Average number of months customers stayed |               18.8 |
+
+## Filters
+
+The dashboard is designed with filters for:
+
+- Contract Type
+- Tenure Group (0–12, 13–24 and 25+ months)
+- Payment Method
+
+## Planned Charts
+
+1. Churn Rate by Contract Type
+2. Churned vs Retained Customers
+3. Revenue at Risk by Payment Method
+4. Churn Rate by Tenure Group
+
+## Key Findings
+
+- Month-to-Month contracts account for all 7 churned customers in this sample.
+- Churn is higher among customers with shorter tenure.
+- Debit Card customers have the highest revenue at risk in this sample.
+- These findings are indicative because the dataset contains only 15 customers.
+
+## How I Built It
+
+- Imported and cleaned the customer churn dataset in Excel.
+- Created a Tenure Group helper column using an IF formula.
+- Calculated key business KPIs using Excel formulas.
+- Prepared Data Validation dropdowns for dashboard filtering.
+- Planned charts to communicate churn and revenue patterns.
+
+## Tools
+
+Microsoft Excel (Tables, Data Validation, SUMPRODUCT, IF formulas and Charts)
+
 
 
 The Excel workbook contains the original dataset, data audit, and cleaned dataset.
