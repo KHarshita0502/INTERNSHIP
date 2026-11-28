@@ -103,7 +103,12 @@ The dashboard is designed with filters for:
 
 ## Tools
 
-Microsoft Excel (Tables, Data Validation, SUMPRODUCT, IF formulas and Charts)
+Microsoft Excel (Tables, Data Validation, SUMPRODUCT, IF formulas and Charts) 
+
+## project file
+
+https://github.com/KHarshita0502/INTERNSHIP/raw/refs/heads/main/Data%20Analytics%20%C2%B7%20TASK-2%20Business%20KPI%20Dashboard.xlsx
+
 
 
 
