@@ -107,9 +107,13 @@ Microsoft Excel (Tables, Data Validation, SUMPRODUCT, IF formulas and Charts)
 
 ## project file
 
-https://github.com/KHarshita0502/INTERNSHIP/raw/refs/heads/main/Data%20Analytics%20%C2%B7%20TASK-2%20Business%20KPI%20Dashboard.xlsx
+![Churn rate by contract type](Churn%20rate%20by%20contract%20type%20Task%202.png)
 
+![Churned vs retained customers](Churned%20vs%20retained%20customers%20Task%202.png)
 
+![Revenue at risk by payment method](Revenue%20at%20risk%20by%20payment%20method%20Task%202.png)
+
+![Churn rate by tenure group](Churn%20rate%20by%20tenure%20group%20Task%20%202.png)
 
 
 The Excel workbook contains the original dataset, data audit, and cleaned dataset.
