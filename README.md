@@ -211,4 +211,95 @@ I tested 10 hand-made customers on the boundaries: 12 vs 13 months, 24 vs 25 mon
 Microsoft Excel (tables, IF, SUMPRODUCT, data validation of results with edge cases)
 
 
+# Executive Analytics Capstone
+
+Task 4 of my Data Analytics virtual internship. I combined my earlier analysis into a short executive deck: five insights, the impact in ranges, the limits of the data, and a recommended action.
+
+**Analysis workbook:** (https://github.com/KHarshita0502/INTERNSHIP/blob/main/TASK-4%20Executive%20Analytics%20Capstone.xlsx)
+**Deck (PowerPoint):**  (https://github.com/KHarshita0502/INTERNSHIP/blob/main/Task%204%20Executive%20Analytics%20Capstone.pptx)
+
+
+Task 4 of my Data Analytics virtual internship. I combined my earlier analysis into a short executive deck: five insights, the impact in ranges, the limits of the data, and a recommended action.
+
+
+## The story
+**Problem:** 7 of 15 customers (46.67%) have left. That is 409.93 of monthly revenue, which is 32% of the total 1,269.85, or about 4,919 a year.
+
+**Five insights**
+1. **Churn sits in Month-to-Month contracts:** 7 of 7 Month-to-Month customers left; 0 of 8 on One Year or Two Year plans.
+2. **Churn happens early:** 6 of 6 customers with 12 months or less left; 1 of 5 at 13-24 months; 0 of 4 at 25+ months.
+3. **Support tickets are an early warning:** 7 of 7 customers with 3 or more tickets left; 0 of 8 with 0-2 tickets.
+4. **Churn is costly:** the lost revenue is about a third of monthly revenue.
+5. **The best customers are safe and valuable:** Two Year customers hold 47% of monthly revenue (599.96) and none has left.
+
+**Recommendation: pilot three retention actions**
+- Call new Month-to-Month customers in their first 30 days and fix repeated support issues.
+- Offer a discounted switch to a One Year plan to the other Month-to-Month customers.
+- Trigger outreach at the third support ticket.
+
+## Expected impact
+| Scenario | Share of at-risk revenue saved | Monthly saved | Yearly saved |
+|---|---:|---:|---:|
+| Low | 10% | 40.99 | 491.92 |
+| Medium | 25% | 102.48 | 1,229.79 |
+| High | 40% | 163.97 | 1,967.66 |
+
+## Assumptions
+- Future customers behave like these 15: the same contract mix and the same churn pattern.
+- The 10%, 25% and 40% rates are illustrative scenarios, not measured results.
+- Revenue means monthly charges only. The cost of the actions is not subtracted.
+- Yearly figures are monthly × 12. The data has no currency, so amounts are in currency units.
+
+## Limitations
+- Only 15 customers, so one customer moves a churn rate by about 7 percentage points.
+- The first three insights overlap: all 7 churned customers are Month-to-Month and have 3 or more tickets. The data cannot show which is the real driver.
+- The data shows association, not cause. Tickets may be a symptom of leaving.
+- The risk score from Task 3 was built on these same customers and needs testing on new data.
+- The data has no dates, so I cannot tell whether churn is rising or falling.
+
+**Next step:** run a small pilot, measure churn before and after, then scale.
+
+## Tools
+Microsoft Excel and PowerPoint)
+**Dataset:** [customer_churn_sample.csv](customer_churn_sample.csv) (15 customers)
+
+## The story
+**Problem:** 7 of 15 customers (46.67%) have left. That is 409.93 of monthly revenue, which is 32% of the total 1,269.85, or about 4,919 a year.
+
+**Five insights**
+1. **Churn sits in Month-to-Month contracts:** 7 of 7 Month-to-Month customers left; 0 of 8 on One Year or Two Year plans.
+2. **Churn happens early:** 6 of 6 customers with 12 months or less left; 1 of 5 at 13-24 months; 0 of 4 at 25+ months.
+3. **Support tickets are an early warning:** 7 of 7 customers with 3 or more tickets left; 0 of 8 with 0-2 tickets.
+4. **Churn is costly:** the lost revenue is about a third of monthly revenue.
+5. **The best customers are safe and valuable:** Two Year customers hold 47% of monthly revenue (599.96) and none has left.
+
+**Recommendation: pilot three retention actions**
+- Call new Month-to-Month customers in their first 30 days and fix repeated support issues.
+- Offer a discounted switch to a One Year plan to the other Month-to-Month customers.
+- Trigger outreach at the third support ticket.
+
+## Expected impact
+| Scenario | Share of at-risk revenue saved | Monthly saved | Yearly saved |
+|---|---:|---:|---:|
+| Low | 10% | 40.99 | 491.92 |
+| Medium | 25% | 102.48 | 1,229.79 |
+| High | 40% | 163.97 | 1,967.66 |
+
+## Assumptions
+- Future customers behave like these 15: the same contract mix and the same churn pattern.
+- The 10%, 25% and 40% rates are illustrative scenarios, not measured results.
+- Revenue means monthly charges only. The cost of the actions is not subtracted.
+- Yearly figures are monthly × 12. The data has no currency, so amounts are in currency units.
+
+## Limitations
+- Only 15 customers, so one customer moves a churn rate by about 7 percentage points.
+- The first three insights overlap: all 7 churned customers are Month-to-Month and have 3 or more tickets. The data cannot show which is the real driver.
+- The data shows association, not cause. Tickets may be a symptom of leaving.
+- The risk score from Task 3 was built on these same customers and needs testing on new data.
+- The data has no dates, so I cannot tell whether churn is rising or falling.
+
+**Next step:** run a small pilot, measure churn before and after, then scale.
+
+## Tools
+Microsoft Excel and PowerPoint
 
