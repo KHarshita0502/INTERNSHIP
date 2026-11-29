@@ -209,3 +209,6 @@ I tested 10 hand-made customers on the boundaries: 12 vs 13 months, 24 vs 25 mon
 
 ## Tools
 Microsoft Excel (tables, IF, SUMPRODUCT, data validation of results with edge cases)
+
+
+
